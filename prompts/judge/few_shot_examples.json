@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "section": "judgment_summary",
+      "gold": "The court granted the plaintiff's claim in part, ordering the defendant to pay damages and court costs.",
+      "answer_good": "The court partially upheld the plaintiff's claim, obliging the defendant to reimburse damages and cover the legal costs.",
+      "answer_bad": "The plaintiff completely lost the case and was fined.",
+      "scores_good": {
+        "accuracy": 9,
+        "completeness": 9,
+        "clarity": 9
+      },
+      "scores_bad": {
+        "accuracy": 1,
+        "completeness": 2,
+        "clarity": 5
+      }
+    }
+  ]
+}

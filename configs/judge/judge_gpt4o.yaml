@@ -1,0 +1,11 @@
+# Configuration of the LLM judge used for scoring (Accuracy, Completeness, Clarity)
+
+model_name: judge-llm
+provider: api        # e.g., "openai", "other"
+api_base: "https://api.your-llm-provider.example/v1"
+model_kwargs:
+  temperature: 0.0
+  max_new_tokens: 512
+
+rubric_path: "prompts/judge/evaluation_rubric.md"
+system_prompt_path: "prompts/judge/system_prompt.txt"

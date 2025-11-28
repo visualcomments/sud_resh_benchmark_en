@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sudresh"
+version = "1.0.0"
+description = "Section-wise extraction benchmark over Russian court decisions with LLM-as-a-Judge"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "GPLv3"}
+authors = [
+  {name = "sud-resh-benchmark authors"},
+]
+dependencies = [
+  "pandas>=2.0.0",
+  "numpy>=1.24.0",
+  "datasets>=2.15.0",
+  "pyarrow>=14.0.0",
+  "tqdm>=4.66.0",
+  "matplotlib>=3.8.0",
+  "scipy>=1.11.0",
+  "statsmodels>=0.14.0",
+]
+
+[project.optional-dependencies]
+inference = [
+  "transformers>=4.40.0",
+  "accelerate>=0.30.0",
+  "torch>=2.2.0",
+]
+dev = [
+  "pytest>=8.0.0",
+  "jupyter>=1.0.0",
+  "ipykernel>=6.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

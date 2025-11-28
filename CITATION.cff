@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or code, please cite the accompanying paper."
+title: "Distilled Reasoning Models Lead Section-wise Extraction from Full Russian Court Decisions"
+authors:
+  - family-names: Kostin
+    given-names: Anton
+  - family-names: Litvak
+    given-names: Ivan
+  - family-names: Malykh
+    given-names: Valentin
+  - family-names: Maksiyan
+    given-names: Tatiana
+  - family-names: Lagutin
+    given-names: Sergey
+  - family-names: Lashkin
+    given-names: Fedor
+  - family-names: Druzhinin
+    given-names: Alexey
+  - family-names: Leva
+    given-names: Roman
+keywords:
+  - legal NLP
+  - Russian case law
+  - section-wise extraction
+  - LLM-as-a-Judge
+  - benchmarks
+license: GPL-3.0-only
+version: "1.0.0"
+date-released: 2025-01-01

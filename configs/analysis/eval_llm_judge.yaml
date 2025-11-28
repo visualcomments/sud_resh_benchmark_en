@@ -1,0 +1,10 @@
+# Configuration for evaluating generations with the LLM-as-a-Judge.
+
+input_table: "data/evaluated_generations/evaluated_generations.parquet"
+output_table: "data/evaluated_generations/evaluated_generations_with_scores.parquet"
+
+judge_config: "configs/judge/judge_gpt4o.yaml"
+
+batch_size: 32
+max_retries: 3
+sleep_between_retries: 2.0

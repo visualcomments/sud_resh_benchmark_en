@@ -1,0 +1,7 @@
+backend: "Agg"
+figsize:
+  - 8
+  - 5
+dpi: 150
+font:
+  size: 11

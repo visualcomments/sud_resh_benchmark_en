@@ -1,0 +1,17 @@
+# High-level definitions for the three rubric dimensions.
+
+accuracy:
+  scale: 1-10
+  description: >
+    Faithfulness to the gold section and to the underlying court decision.
+    Scores near 10 indicate no factual errors or unsupported claims.
+completeness:
+  scale: 1-10
+  description: >
+    Coverage of all legally relevant points for the target section.
+    Scores near 10 indicate that all key elements are present.
+clarity:
+  scale: 1-10
+  description: >
+    Organization, readability, and stylistic clarity of the answer.
+    Scores near 10 indicate well-structured, concise, and easy-to-follow text.

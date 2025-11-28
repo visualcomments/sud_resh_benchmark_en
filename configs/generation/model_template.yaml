@@ -1,0 +1,16 @@
+# Template config for adding a new model to sud-resh-benchmark
+model_name: YOUR_MODEL_NAME
+provider: hf   # or "vllm", "api"
+revision: main
+dtype: bfloat16
+
+max_new_tokens: 2048
+temperature: 0.7
+top_p: 0.9
+top_k: 50
+repetition_penalty: 1.0
+
+stop_sequences:
+  - "</s>"
+
+batch_size: 1

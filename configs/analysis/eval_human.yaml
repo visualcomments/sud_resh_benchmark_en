@@ -1,0 +1,12 @@
+# Configuration for human evaluation analysis.
+
+raw_dir: "human_eval/raw_anonymized"
+processed_dir: "human_eval/processed"
+
+merged_annotations: "human_eval/processed/human_scores_agg.parquet"
+human_vs_llm_table: "human_eval/processed/human_vs_llm_scores.parquet"
+
+metrics:
+  - spearman
+  - pearson
+  - fleiss_kappa
